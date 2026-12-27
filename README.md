@@ -1,31 +1,61 @@
+<div align="center">
 
-# 👋 &nbsp;Hi there
+# Parsa Mehdipour
 
-I am an experienced software developer proficient in .NET Core and C#, with a focus on building robust web services. My expertise extends to banking, taxation, and e-commerce domains. Connect with me on LinkedIn:   [Parsa Mehdipour](http://www.linkedin.com/in/parsa-mehdipour-7b40861b5). Feel free to reach out anytime.
-&nbsp;
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&center=true&vCenter=true&width=520&lines=Software+Engineer;C%23+%2F+.NET+%7C+DDD+%7C+CQRS;Learning+AI+Engineering" alt="Software Engineer. C#/.NET, DDD, CQRS. Learning AI Engineering." />
 
-## 👇 &nbsp;Current project
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/parsa-mehdipour)
 
-I'm currently developing a Healthcare Appointment Service 🧑‍⚕️ that empowers patients to manage their appointments with ease and efficiency. This service aims to streamline the scheduling process, offering patients greater control over their healthcare journey.
-
-![Screenshot 2025-03-06 080815-modified](https://github.com/user-attachments/assets/f068e112-53cd-4c14-a911-8035c88d5dd7)
-
-&nbsp;
-
-<div>
-<p align="center">
-<picture>
-<source 
-  srcset="https://github-readme-stats.vercel.app/api?username=ParsaMehdipour&show_icons=true&theme=radical"
-  media="(prefers-color-scheme: dark)"
-/>
-<img style="margin:auto; width:50%; border:3px solid green; padding:10px;" src="https://github-readme-stats.vercel.app/api?username=ParsaMehdipour&show_icons=true" />
-</picture>
-<!-- <img style="width:35%;" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParsaMehdipour&hide=scss,less,svelte,css,html,php,dockerfile,batchfile,javascript,ruby,shell,typescript&langs_count=2" /> -->
-</p>
 </div>
 
-## 🖥 &nbsp;Past work
+## About
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ParsaMehdipour&repo=Digital-Cinema&bg_color=ffffff00&text_color=0055ff)](https://github.com/ParsaMehdipour/Digital-Cinema)&nbsp;[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ParsaMehdipour&repo=Intro-To-Flyweight-Design-Pattern&bg_color=ffffff00&text_color=0055ff)](https://github.com/ParsaMehdipour/Intro-To-Flyweight-Design-Pattern) &nbsp;
-&nbsp;
+Software engineer with 4 years of experience, working mainly in C# and .NET, with experience in banking, taxation and e-commerce. I have built LLM-powered applications with the OpenAI and Anthropic APIs, and I am now deepening my skills in **AI Engineering**.
+
+> [!NOTE]
+> Currently building a **Healthcare Appointment Service** that helps patients manage their bookings.
+
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,azure,postgres,elasticsearch,docker,git" alt="C#, .NET, Python, Azure, PostgreSQL, Elasticsearch, Docker, Git" />
+</p>
+
+| Area | Tools and practices |
+| --- | --- |
+| Backend | ASP.NET Core, Entity Framework Core, API development, Blazor |
+| Architecture | Domain-Driven Design, CQRS (MediatR) |
+| Data | SQL Server, PostgreSQL, Elasticsearch |
+| AI | OpenAI API, Anthropic API |
+
+## AI Engineering roadmap
+
+```mermaid
+flowchart LR
+    A[LLM APIs] --> B[RAG] --> C[Evaluation] --> D[Agents] --> E[Production]
+```
+
+## Featured work
+
+| Project | Highlights |
+| --- | --- |
+| [Digital Cinema](https://github.com/ParsaMehdipour/Digital-Cinema) | Movie ticket booking: DDD, PostgreSQL, Elasticsearch, Docker |
+
+<details>
+<summary><b>Design pattern examples in C#</b></summary>
+
+- [Command](https://github.com/ParsaMehdipour/Intro-To-Command-Design-Pattern)
+- [Composite](https://github.com/ParsaMehdipour/Intro-To-Composite-Design-Pattern)
+- [Proxy](https://github.com/ParsaMehdipour/Intro-To-Proxy-Design-Pattern)
+- [Flyweight](https://github.com/ParsaMehdipour/Intro-To-Flyweight-Design-Pattern)
+- [Mediator](https://github.com/ParsaMehdipour/Intro-To-Mediator-Design-Pattern)
+- [Rules Engine](https://github.com/ParsaMehdipour/Intro-To-Rules-Engine-Design-Pattern)
+
+</details>
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ParsaMehdipour/ParsaMehdipour/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ParsaMehdipour/ParsaMehdipour/output/snake.svg" alt="Contribution graph snake animation" />
+</picture>
